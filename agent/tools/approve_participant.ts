@@ -5,7 +5,7 @@ import { applicantId, projectId, runProjectTool } from "../lib/project-tools.js"
 import { approveParticipant } from "../../src/project-store.js";
 
 export default defineTool({
-  description: "Approve an existing participation request for a project the signed-in user owns. Requires their confirmation.",
+  description: "Approve a pending application for a project the signed-in user owns. Open a chat conversation so the owner can confirm the approval.",
   inputSchema: z.strictObject({ projectId, applicantId }),
   approval: {
     request: always(),

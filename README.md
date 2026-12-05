@@ -43,6 +43,12 @@ Try this workflow with a separate terminal for each person:
 3. As Alice, ask “Show pending participants for Onboarding Pilot.” Then ask “Approve Bob for Onboarding Pilot” and choose the approval option in the terminal.
 4. As Alice, ask “Show approved participants for Onboarding Pilot” or “Set Onboarding Pilot to active.”
 
+## Connect an MCP client
+
+Configure a Streamable HTTP MCP connection at `http://127.0.0.1:2000/eve/v1/mcp`. For a hosted agent, use the deployment origin with the same path. Set the `Authorization` header to `Bearer <personal key>` using the key for the account that should run the tools.
+
+MCP clients can create, list, inspect, and update projects, submit applications, and list participants when signed in as the owner. These calls run directly against the project database. For participant approval, ask the agent in terminal chat and confirm the application's approval when prompted.
+
 ## Deploy to Vercel
 
 Install and sign in to the Vercel CLI, then run `npm exec -- eve link` to create or select the project. Use a Vercel project with AI Gateway access.
